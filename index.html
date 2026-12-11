@@ -169,4 +169,9 @@ const W=$('#wire'),path=t=>{const e=v=>v*v*(3-2*v),c=v=>Math.max(0,Math.min(1,v)
 const show=h=>{const c=$('#crt');c.innerHTML=h;c.classList.remove('boot');c.offsetWidth;c.classList.add('boot')};
 $('.go').onclick=e=>{e.target.hidden=true;$('#con').classList.add('run');let s;const run=n=>{s=s||n;const t=Math.min(1,(n-s)/2200);path(t);if(t<1)return requestAnimationFrame(run);tone(70,.35,.4);tone(900,.08,.15);navigator.vibrate&&navigator.vibrate(60);$('#con').classList.add('live','hit');setTimeout(()=>show(INFO),350)};requestAnimationFrame(run)};
 for(const k in LINKS){const b=document.createElement('button');b.textContent=k;b.onclick=()=>{click();if($('#con').classList.contains('live'))show(`${k}<br><a href="${LINKS[k][0]}" target="_blank" rel="noopener">${LINKS[k][1]}</a>`)};$('#pad').append(b)}
-</script></body></html>
+</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
